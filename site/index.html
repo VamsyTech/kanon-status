@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanon status</title>
+<meta name="description" content="Whether Kanon's projects, sign-in, hosted sites, console and website answer, checked from outside.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; connect-src 'self' https://*.kanon.systems https://kanon.systems; img-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root { --bg:#0d0e12; --surface:#13151c; --line:#252836; --fg:#edeef2; --fg-2:#a9adbd; --fg-3:#8388a0; --ok:#3ddc84; --warn:#f5b041; --bad:#ff6b6b; --none:#2b2f3f; }
+* { box-sizing: border-box; } body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, sans-serif; }
+main, header, footer { max-width: 820px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; justify-content: space-between; align-items: center; padding-top: 28px; } header b { font-size: 19px; }
+a { color: var(--fg-2); } h1 { font-size: 30px; line-height: 1.2; margin: 52px 0 6px; } h1.bad { color: var(--bad); } h2 { font-size: 19px; margin: 44px 0 8px; }
+p { color: var(--fg-2); margin: 0 0 12px; } ul { list-style: none; margin: 28px 0 0; padding: 0; }
+li { border-top: 1px solid var(--line); padding: 18px 0; } .row { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
+.row small, .legend { color: var(--fg-3); font-size: 14px; } .row small { display: block; } .state { white-space: nowrap; } .state.ok { color: var(--ok); } .state.bad { color: var(--bad); }
+.bars { display: flex; gap: 2px; height: 30px; margin: 12px 0 6px; } .bars i { flex: 1; border-radius: 2px; background: var(--none); } .bars .ok { background: var(--ok); } .bars .warn { background: var(--warn); } .bars .bad { background: var(--bad); }
+.legend { display: flex; justify-content: space-between; } footer { padding: 40px 20px 60px; color: var(--fg-3); font-size: 14px; }
+@media (max-width: 560px) { .bars i:nth-child(-n+45) { display: none; } h1 { font-size: 25px; } }
+</style>
+</head>
+<body>
+<header><b>kanon</b><a href="https://kanon.systems/">kanon.systems</a></header>
+<main>
+  <h1 id="head">Reading the last check…</h1>
+  <p id="sub" role="status"></p>
+  <ul id="list"></ul>
+  <h2>Incidents</h2>
+  <div id="incidents"></div>
+</main>
+<footer>This page does not run on Kanon's servers, so it stays up when they do not. An address counts as down when three tries over half a minute fail. Checks run about every five minutes and are sometimes late. <a href="https://kanon.systems/trust">Who runs Kanon</a></footer>
+<noscript>This page needs JavaScript to show the checks.</noscript>
+<script src="status.js"></script>
+</body>
+</html>

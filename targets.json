@@ -1,0 +1,7 @@
+[
+  { "key": "projects", "name": "Projects", "about": "A live project's database, through its API", "url": "https://notes-demo.kanon.systems/rest/v1/", "ok": [200] },
+  { "key": "signin", "name": "Sign-in", "about": "A live project's sign-in service", "url": "https://notes-demo.kanon.systems/auth/v1/health", "ok": [200] },
+  { "key": "sites", "name": "Hosted sites", "about": "A live project's site", "url": "https://notes-demo.kanon.systems/", "ok": [200] },
+  { "key": "console", "name": "Console", "about": "Where projects are managed", "url": "https://console.kanon.systems/console", "ok": [200] },
+  { "key": "website", "name": "Website", "about": "kanon.systems and the documentation", "url": "https://kanon.systems/", "ok": [200] }
+]
